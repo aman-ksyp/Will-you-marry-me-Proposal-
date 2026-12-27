@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Will you marry me? 💍</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="themes.css">
+</head>
+<body class="intro-locked theme-moon">
+
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="A sealed letter for you">
+  <div class="intro-kicker">A letter has arrived</div>
+  <h2>For <span class="grad" data-name>you</span></h2>
+  <button class="envelope" id="envelope" type="button" aria-label="Open the letter">
+    <span class="env-back"></span>
+    <span class="env-letter" aria-hidden="true">
+      <span class="seal-script">For my dearest</span>
+      <span class="seal-script" data-name>love</span>
+      <span class="tiny-hearts">♥ ♥ ♥</span>
+    </span>
+    <span class="env-pocket"></span>
+    <span class="env-flap"></span>
+    <span class="env-seal" aria-hidden="true">♥</span>
+  </button>
+  <div class="hint">Tap the seal to open it 💌</div>
+  <button class="skip" id="skipIntro" type="button">Skip the envelope →</button>
+  <div class="bunny bunny--intro" id="introBunny" role="img" aria-label="A giggling bunny waving hello"></div>
+</div>
+
+<div class="aurora" aria-hidden="true">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+</div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+
+<button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+  <span id="musicLabel">Play our melody</span>
+</button>
+
+<main>
+  <!-- ========================================================
+       HERO
+       ======================================================== -->
+  <section class="hero">
+    <div class="bunny bunny--hero" id="heroBunny" role="img" aria-label="A playful bunny waving and saying Hiii Cutiee"></div>
+    <div class="eyebrow">To my dearest <span data-name>my love</span></div>
+    <h1>Will you <span class="grad">marry me?</span></h1>
+    <div class="moon-scene">
+      <img src="moonlit.svg" width="600" height="320" alt="Two bunnies sharing a heart on a swing beneath the moon">
+      <button type="button" aria-label="Reveal wish 1">✦</button>
+      <button type="button" aria-label="Reveal wish 2">✦</button>
+      <button type="button" aria-label="Reveal wish 3">✦</button>
+      <button type="button" id="swingBunnies" aria-label="Pet the bunny couple"></button>
+    </div>
+    <p id="wish" aria-live="polite">Tap a golden star to find a wish.</p>
+    <p class="letter-hint">A little letter from my heart to yours. Scroll down slowly — every single word is only for you.</p>
+    <a class="scroll-cue" href="#story">Scroll <span class="arrow" aria-hidden="true"></span></a>
+  </section>
+
+  <!-- ========================================================
+       OUR STORY  (edit the milestones in CONFIG.story)
+       ======================================================== -->
+  <section id="story">
+    <h2 class="section-title grad reveal">Our story so far</h2>
+    <p class="section-sub reveal">Every little moment led me to this one</p>
+    <div class="card reveal">
+      <div class="story" id="storyList"></div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       LOVE LETTER  (edit the paragraphs below freely)
+       ======================================================== -->
+  <section id="letter">
+    <div class="card letter reveal">
+      <p class="salutation">Dearest <span data-name>My Love</span>,</p>
+
+      <p class="letter-p">From the very first hello, you turned my ordinary days into something worth remembering. Somewhere between our endless conversations and the way you laugh at my worst jokes, my heart quietly decided it didn't want anyone else.</p>
+
+      <p class="letter-p">You are my calm on loud days and my sunshine on grey ones. You make me want to be softer, braver and better — not because you ask me to, but because your love makes me feel like I finally can be.</p>
+
+      <p class="letter-p">I don't need a castle or a thousand roses. I just want a life full of tiny moments with you — morning coffee, silly arguments about what to watch, your head on my shoulder, and a hundred years of coming home to you.</p>
+
+      <p class="letter-p">So with every piece of my heart, and every beat it has left — <span class="her">I'm asking you to be my forever.</span></p>
+
+      <p class="signature">♥ Yours, always,<br><span data-myname>me</span></p>
+
+      <div class="letter-actions">
+        <button class="chip-btn" id="readAloud" type="button" aria-pressed="false">🔊 Read it to me</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       LIVE COUNTER
+       ======================================================== -->
+  <section>
+    <h2 class="section-title grad reveal">The time I've been the luckiest person alive</h2>
+    <p class="section-sub reveal">Since the day you walked into my life</p>
+
+    <div class="card reveal">
+      <div class="counter-grid">
+        <div class="count-box">
+          <div class="num grad" id="cDays">0</div>
+          <div class="lbl">Days</div>
+        </div>
+        <div class="count-box">
+          <div class="num grad" id="cHours">00</div>
+          <div class="lbl">Hours</div>
+        </div>
+        <div class="count-box">
+          <div class="num grad" id="cMins">00</div>
+          <div class="lbl">Minutes</div>
+        </div>
+        <div class="count-box">
+          <div class="num grad" id="cSecs">00</div>
+          <div class="lbl">Seconds</div>
+        </div>
+      </div>
+      <p class="beats">💗 that's roughly <b id="cBeats">0</b> heartbeats that skip every time I think of you. <span aria-hidden="true">💗</span></p>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       REASONS I LOVE YOU  (flip cards, generated from CONFIG)
+       ======================================================== -->
+  <section>
+    <h2 class="section-title grad reveal">Reasons I love you</h2>
+    <p class="section-sub reveal">Tap a card to turn it over</p>
+    <div class="reasons reveal" id="reasons"></div>
+  </section>
+
+  <!-- ========================================================
+       SECRET SCRATCH CARD  (message comes from CONFIG.secretMessage)
+       ======================================================== -->
+  <section>
+    <h2 class="section-title grad reveal">A little secret for you</h2>
+    <p class="section-sub reveal">Scratch the foil with your finger or mouse</p>
+
+    <div class="card reveal">
+      <div class="scratch-wrap" id="scratchWrap">
+        <div class="scratch-message">
+          <span data-secret></span>
+          <span class="from">— <span data-myname>me</span></span>
+        </div>
+        <canvas class="scratch-canvas" id="scratchCanvas" aria-label="Scratch card hiding a secret love message"></canvas>
+      </div>
+      <p class="scratch-actions"><button class="chip-btn" id="scratchRevealBtn" type="button">✨ Reveal it for me</button></p>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       LOVE-O-METER
+       ======================================================== -->
+  <section>
+    <h2 class="section-title grad reveal">How much do I love you?</h2>
+    <p class="section-sub reveal">Press and hold my hand — let's measure it</p>
+
+    <div class="card reveal meter-card">
+      <div class="meter-bottom">
+        <div class="meter-wrap">
+          <div class="meter-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="meterBar">
+            <div class="meter-fill" id="meterFill"></div>
+          </div>
+          <div class="meter-read" id="meterRead">Hold my hand to measure…</div>
+        </div>
+        <button class="btn" id="holdBtn" type="button">🤝 Hold my hand</button>
+      </div>
+      <div class="bunny-stage" id="meterStage">
+        <div class="bunny" id="meterBunny" role="img" aria-label="A bunny cheering for your love-o-meter">
+          <span class="bunny-bubble" id="meterSign" aria-live="polite">Love-o-meter 0%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       TAP THE HEART
+       ======================================================== -->
+  <section>
+    <h2 class="section-title grad reveal">One more way to say it</h2>
+    <p class="section-sub reveal">Go on, tap the heart</p>
+
+    <div class="card reveal">
+      <div class="kiss-wrap">
+        <div class="bunny kiss-bunny" id="kissBunny" role="img" aria-label="A bunny blowing kisses"></div>
+        <button class="big-heart" id="bigHeart" type="button" aria-label="Send a kiss">💖</button>
+        <p class="kiss-line">Kisses sent so far: <b id="kissCount">0</b></p>
+        <p class="kiss-reaction" id="kissReaction" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       THE QUESTION
+       ======================================================== -->
+  <section class="final">
+    <h2 class="section-title grad reveal">It all comes down to this…</h2>
+    <p class="section-sub reveal">There are only two answers — one of them keeps running away</p>
+
+    <p class="question grad reveal">Will you marry me?</p>
+    <p class="lead reveal">I already know how I want the rest of my life to look: it's you, in every single version of it.</p>
+
+    <div class="ask reveal" id="ask">
+      <button class="btn yes" id="yesBtn" type="button">Yes, I will 💍</button>
+      <button class="btn maybe" id="maybeBtn" type="button">Let me think…</button>
+      <div class="bunny bunny--ask" id="askBunny" role="img" aria-label="A bunny holding a ring">
+        <span class="bunny-bubble" id="askBubble">Pick the pink one 💍</span>
+      </div>
+    </div>
+
+    <div class="answer" id="answer" role="status" aria-live="polite">
+      <div class="bunny bunny--yes happy" id="yesBunny" role="img" aria-label="Two happy bunnies celebrating"></div>
+      <h3 class="grad"><span data-name>She</span> said YES! 💍</h3>
+      <p>You just made me the happiest person in the entire universe. I promise to keep choosing you — on the easy days, the hard days, and every ordinary Tuesday in between.</p>
+      <p class="kisses-line" aria-hidden="true">💋 💋 💋</p>
+      <p class="come-here">Now come here — I have a ring and a whole lifetime to give you.</p>
+      <p class="ps">P.S. I made us a little postcard of the moment you said yes.</p>
+      <canvas id="keepsake" width="1080" height="1350" role="img" aria-label="Our proposal postcard"></canvas>
+      <a class="chip-btn" id="saveCard" download="our-forever.png">💌 Save our postcard</a>
+    </div>
+  </section>
+</main>
+
+<footer>Made with <span class="dot">♥</span> by <span data-myname>me</span>, only for <span data-name>you</span></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+

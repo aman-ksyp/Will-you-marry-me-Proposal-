@@ -1,0 +1,21 @@
+﻿<svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg">
+        <style>@media (prefers-reduced-motion:no-preference){.pair{transform-origin:300px 0;animation:swing 4s ease-in-out infinite alternate}} @keyframes swing{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}</style><defs>
+          <g id="rabbit" stroke="#744357" stroke-width="3">
+            <ellipse cy="-42" rx="46" ry="46" fill="currentColor"/>
+            <g fill="currentColor"><ellipse cx="-26" cy="-158" rx="17" ry="50" transform="rotate(-10 -26 -158)"/><ellipse cx="26" cy="-158" rx="17" ry="50" transform="rotate(10 26 -158)"/></g>
+            <path d="M-34 -190l9 53M34 -190l-9 53" stroke="#ffb8c8" stroke-width="14" stroke-linecap="round"/>
+            <ellipse cy="-101" rx="63" ry="51" fill="currentColor"/>
+            <path d="M-30 -100q6 -10 12 0M18 -100q6 -10 12 0M-8 -88q4 7 8 0q4 7 8 0" fill="none" stroke-linecap="round"/>
+            <path d="M-44 -87h12M32 -87h12" stroke="#ffacb8" stroke-width="11" stroke-linecap="round"/>
+            <g fill="currentColor"><ellipse cx="-27" cy="-5" rx="18" ry="13"/><ellipse cx="27" cy="-5" rx="18" ry="13"/></g>
+          </g>
+        </defs>
+        <g><path fill="#ffe6a8" d="M134 27a69 69 0 1 0 62 105A80 80 0 0 1 134 27"/><path d="M0 320V230Q45 158 105 230Q179 217 191 291H417Q445 206 498 228Q540 128 600 201V320" fill="#decafa"/></g>
+        <g class="pair">
+          <path d="M132 -50L151 264H449L468 -50" stroke="#ffeab9" stroke-width="5" fill="none"/>
+          <rect x="129" y="259" width="342" height="16" rx="8" fill="#ce8794"/>
+          <use href="#rabbit" transform="translate(236 251) rotate(5)" color="#fffaf1"/>
+          <use href="#rabbit" transform="translate(364 251) rotate(-5)" color="#ffdece"/>
+          <path fill="#ed5378" d="M300 247L263 213C240 185 280 165 300 192C320 165 360 185 337 213Z"/>
+        </g>
+      </svg>

@@ -1,0 +1,350 @@
+/* ============================================================
+   🎨  BACKGROUND THEMES — preview file
+   Moonlit Clouds (theme-moon) is the default. To try another
+   mood, add ONE of these classes to <body> in index.html:
+
+     <body class="intro-locked theme-pastel">   ← Blush Pastel Dream
+     <body class="intro-locked theme-sunset">   ← Rose Sunset Glow
+     <body class="intro-locked theme-starry">   ← Starry Pink Night
+     <body class="intro-locked theme-clouds">   ← Cotton Candy Clouds
+
+   Nothing here changes the default look. Delete this file
+   (and its <link> in index.html) to go back to how it was.
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   1) BLUSH PASTEL DREAM
+   Soft cream + blush pink everywhere, dark rose text.
+   ------------------------------------------------------------ */
+body.theme-moon, .theme-moon .intro{
+  --rose-soft:#ffd0df;
+  --rose:#ff94be;
+  --lilac:#dfc7ff;
+  background:
+    radial-gradient(circle,#fff9 1px,transparent 2px) 0 0/89px 107px,
+    radial-gradient(circle,#ffdbac 1px,transparent 2px) 40px 10px/131px 139px,
+    radial-gradient(ellipse at bottom,#ae83c2,transparent 62%),
+    linear-gradient(#252052,#635198 75%,#8e76b9);
+  background-attachment:fixed;
+}
+.theme-moon .aurora,.theme-moon .bunny--hero,.theme-moon .letter-hint{ display:none; }
+.theme-moon .veil{ background:linear-gradient(transparent 40%,#271e5355); }
+@media (max-width:460px){
+  .theme-moon .hero{ padding:74px 12px 88px; }
+  .theme-moon .hero h1 .grad{ display:block; white-space:normal; }
+  .theme-moon .eyebrow{ margin-bottom:14px; }
+  .theme-moon #wish{ margin-top:18px; min-height:4.2em; }
+}
+@media (orientation:landscape) and (max-height:500px) and (min-width:500px){
+  .theme-moon section.hero{ display:grid; grid-template-columns:1fr 1fr; align-content:center; padding:58px 14px 56px; gap:8px; }
+  .theme-moon .hero .moon-scene{ grid-area:1 / 2 / 4 / 3; margin:0; }
+  .theme-moon .hero .eyebrow{ justify-content:center; margin:0; letter-spacing:.08em; }
+  .theme-moon .hero h1{ font-size:clamp(30px,5vw,46px); }
+  .theme-moon .hero #wish{ font-size:16px; margin:0 auto; }
+  .theme-moon .scroll-cue{ bottom:10px; }
+}
+.theme-moon .hero{ min-height:100svh; padding:82px 16px 96px; }
+.theme-moon .eyebrow{ letter-spacing:.2em; gap:8px; overflow-wrap:anywhere; max-width:100%; }
+.theme-moon .hero h1{ font:400 clamp(38px,7vw,76px)/1.1 Georgia,serif; letter-spacing:-.05em; }
+.theme-moon .hero h1 .grad{ color:#ffd0df; font-style:italic; white-space:nowrap; }
+.theme-moon .moon-scene{ display:block; position:relative; width:min(100%,560px); margin-top:24px; }
+.moon-scene img{ display:block; width:100%; height:auto; border-radius:45% 45% 20px 20px; }
+.moon-scene button{
+  position:absolute; width:48px; height:48px; padding:0; border:none; background:none;
+  color:#ffdf86; font:clamp(30px,5vw,42px)/1 Georgia,serif; cursor:pointer;
+  text-shadow:0 0 9px #ffce69,0 2px 4px #533b74;
+}
+.moon-scene button:nth-of-type(1){ left:7%; bottom:16%; }
+.moon-scene button:nth-of-type(2){ right:10%; top:7%; }
+.moon-scene button:nth-of-type(3){ right:7%; bottom:16%; }
+.moon-scene button:not(#swingBunnies):is(:hover,[aria-pressed=true]){ transform:scale(1.2) rotate(12deg); color:white; }
+.moon-scene #swingBunnies{ left:28%; top:12%; width:44%; height:70%; border-radius:35%; }
+.theme-moon #wish{ display:block; font:italic clamp(19px,3vw,24px)/1.4 Georgia,serif; min-height:2.8em; color:white; }
+.theme-moon .scroll-cue{ color:white; }
+
+body.theme-pastel{
+  --cream:#5a2740;
+  --rose:#ff6f9c;
+  --rose-soft:#e0568a;
+  --gold:#e3a24b;
+  --lilac:#b978ff;
+  --glass-border:rgba(255,120,165,.28);
+  --shadow:0 24px 70px rgba(196,86,130,.22);
+  background:
+    radial-gradient(1100px 760px at 12% -10%, #ffe3ec 0%, transparent 62%),
+    radial-gradient(1000px 720px at 110% 10%, #ffe6d2 0%, transparent 58%),
+    radial-gradient(900px 900px at 50% 120%, #ffd9e8 0%, transparent 60%),
+    linear-gradient(180deg, #fff8f2 0%, #fff0f5 45%, #ffe6ef 100%);
+  background-attachment:fixed;
+}
+body.theme-pastel .aurora{ opacity:.5; filter:blur(90px) saturate(.85); }
+body.theme-pastel .blob{ mix-blend-mode:normal; }
+body.theme-pastel .blob.b1{ background:#ffc2d6; }
+body.theme-pastel .blob.b2{ background:#ffd9bd; }
+body.theme-pastel .blob.b3{ background:#e3c9ff; }
+body.theme-pastel .veil{
+  background:radial-gradient(circle at 50% 30%, transparent 0%, rgba(255,170,200,.18) 70%, rgba(255,120,165,.34) 100%);
+}
+body.theme-pastel .card{
+  background:linear-gradient(160deg, rgba(255,255,255,.78), rgba(255,244,248,.6));
+  border-color:rgba(255,120,165,.22);
+  box-shadow:0 24px 60px rgba(196,86,130,.16);
+}
+body.theme-pastel .card::before{
+  background:radial-gradient(600px 200px at 10% 0%, rgba(255,150,185,.22), transparent 65%);
+}
+body.theme-pastel .music-toggle{
+  background:rgba(255,255,255,.62);
+  border-color:rgba(255,120,165,.3);
+  color:var(--cream);
+}
+body.theme-pastel .music-toggle:hover{ background:rgba(255,255,255,.8); }
+body.theme-pastel .section-sub,
+body.theme-pastel .hero p,
+body.theme-pastel .scroll-cue,
+body.theme-pastel .intro .hint,
+body.theme-pastel .intro .skip{
+  color:rgba(90,39,64,.72);
+}
+body.theme-pastel .letter p{ color:rgba(90,39,64,.9); }
+body.theme-pastel .letter .signature{ color:var(--gold); }
+body.theme-pastel .chip-btn{
+  background:rgba(255,255,255,.66);
+  border-color:rgba(255,120,165,.3);
+  color:var(--cream);
+}
+body.theme-pastel .chip-btn:hover{ background:rgba(255,255,255,.88); }
+body.theme-pastel .meter-bar{ background:rgba(255,130,170,.18); }
+body.theme-pastel .intro{
+  background:
+    radial-gradient(700px 500px at 50% 32%, rgba(255,170,200,.45), transparent 70%),
+    radial-gradient(900px 600px at 50% 105%, rgba(255,214,186,.4), transparent 70%),
+    #fff4f1;
+}
+body.theme-pastel .intro .skip:hover{ color:var(--cream); }
+body.theme-pastel .bunny-bubble{
+  background:#fffdfb;
+  color:#5a2740;
+  box-shadow:0 10px 24px rgba(196,86,130,.24);
+}
+body.theme-pastel .grad{
+  background:linear-gradient(100deg, #e3a24b, #ff7aa5 36%, #e0568a 62%, #b978ff);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+body.theme-pastel .hero h1,
+body.theme-pastel .big-ring{ filter:drop-shadow(0 10px 30px rgba(255,120,165,.35)); }
+
+/* ------------------------------------------------------------
+   2) ROSE SUNSET GLOW
+   Warm peach, coral and rose — like a sunset on the horizon.
+   ------------------------------------------------------------ */
+body.theme-sunset{
+  --rose:#ff5f7e;
+  --rose-soft:#ffb3a0;
+  --gold:#ffe0b0;
+  --lilac:#ff9ad5;
+  --glass-border:rgba(255,200,180,.24);
+  background:
+    radial-gradient(1100px 700px at 15% -5%, #8e2450 0%, transparent 60%),
+    radial-gradient(1100px 760px at 85% 8%, #c4473f 0%, transparent 58%),
+    radial-gradient(900px 760px at 50% 110%, #5c1c5e 0%, transparent 62%),
+    linear-gradient(180deg, #3a1026 0%, #6a1f3a 38%, #2c0a24 100%);
+  background-attachment:fixed;
+}
+body.theme-sunset .aurora{ opacity:.7; filter:blur(90px); }
+body.theme-sunset .blob.b1{ background:#ff4060; }
+body.theme-sunset .blob.b2{ background:#ff8a4c; }
+body.theme-sunset .blob.b3{ background:#ff5fae; opacity:.62; }
+body.theme-sunset .veil{
+  background:radial-gradient(circle at 50% 26%, rgba(255,196,140,.16) 0%, transparent 42%, rgba(24,4,18,.5) 76%, rgba(10,2,10,.82) 100%);
+}
+
+/* ------------------------------------------------------------
+   3) STARRY PINK NIGHT
+   Deep midnight plum with extra-starry sparkle and pink glow.
+   ------------------------------------------------------------ */
+body.theme-starry{
+  --rose:#ff4f9a;
+  --rose-soft:#ff96d0;
+  --gold:#ffe6b8;
+  --lilac:#9b6dff;
+  --glass-border:rgba(255,160,220,.2);
+  background:
+    radial-gradient(1000px 700px at 20% -8%, #3a155e 0%, transparent 60%),
+    radial-gradient(1000px 760px at 105% 12%, #5c1a6e 0%, transparent 56%),
+    radial-gradient(900px 900px at 50% 118%, #4b1860 0%, transparent 60%),
+    linear-gradient(180deg, #070416 0%, #150a30 48%, #090418 100%);
+  background-attachment:fixed;
+}
+body.theme-starry::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background-image:
+    radial-gradient(1.6px 1.6px at 8% 14%, #fff 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 22% 62%, #ffd9f2 50%, transparent 51%),
+    radial-gradient(1.8px 1.8px at 37% 28%, #fff 50%, transparent 51%),
+    radial-gradient(1.3px 1.3px at 54% 74%, #ffe6c8 50%, transparent 51%),
+    radial-gradient(1.7px 1.7px at 68% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 81% 55%, #ffd0ec 50%, transparent 51%),
+    radial-gradient(1.9px 1.9px at 92% 30%, #fff 50%, transparent 51%),
+    radial-gradient(1.3px 1.3px at 14% 86%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 45% 46%, #ffe6c8 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 74% 88%, #fff 50%, transparent 51%);
+  background-size:520px 520px;
+  opacity:.75;
+  animation:themeTwinkle 5s ease-in-out infinite alternate;
+}
+@keyframes themeTwinkle{
+  0%{ opacity:.55; }
+  100%{ opacity:.95; }
+}
+body.theme-starry .veil{
+  background:
+    radial-gradient(600px 400px at 50% 18%, rgba(255,110,205,.14) 0%, transparent 70%),
+    radial-gradient(circle at 50% 30%, transparent 0%, rgba(4,2,16,.55) 74%, rgba(2,1,10,.88) 100%);
+}
+
+/* ------------------------------------------------------------
+   4) COTTON CANDY CLOUDS
+   Dreamy sky-pink and lilac with soft floating clouds.
+   ------------------------------------------------------------ */
+body.theme-clouds{
+  --cream:#4a2148;
+  --rose:#ff69a7;
+  --rose-soft:#f06aa8;
+  --gold:#e0a44f;
+  --lilac:#b07bff;
+  --glass-border:rgba(255,150,200,.28);
+  --shadow:0 24px 70px rgba(150,90,190,.22);
+  background:
+    radial-gradient(1100px 760px at 10% -8%, #ffe0f1 0%, transparent 62%),
+    radial-gradient(1000px 720px at 108% 12%, #e9dcff 0%, transparent 58%),
+    radial-gradient(900px 900px at 50% 118%, #ffd6ec 0%, transparent 60%),
+    linear-gradient(180deg, #fdf6ff 0%, #f7ecff 42%, #ffeaf6 100%);
+  background-attachment:fixed;
+}
+body.theme-clouds .aurora{ opacity:.55; filter:blur(90px) saturate(.9); }
+body.theme-clouds .blob{ mix-blend-mode:normal; }
+body.theme-clouds .blob.b1{ background:#ffc8e6; }
+body.theme-clouds .blob.b2{ background:#dcc8ff; }
+body.theme-clouds .blob.b3{ background:#ffd9c9; opacity:.8; }
+body.theme-clouds .veil{
+  background:radial-gradient(circle at 50% 30%, transparent 0%, rgba(255,180,220,.16) 72%, rgba(190,140,240,.3) 100%);
+}
+body.theme-clouds::before,
+body.theme-clouds::after{
+  content:"";
+  position:fixed;
+  left:-30vw;
+  width:80vw;
+  height:34vh;
+  z-index:0;
+  pointer-events:none;
+  background:
+    radial-gradient(50% 60% at 20% 70%, rgba(255,255,255,.7) 0%, transparent 70%),
+    radial-gradient(40% 55% at 45% 55%, rgba(255,255,255,.6) 0%, transparent 70%),
+    radial-gradient(45% 60% at 72% 72%, rgba(255,255,255,.65) 0%, transparent 70%);
+  animation:themeClouds 70s linear infinite;
+}
+body.theme-clouds::after{
+  top:42vh;
+  opacity:.6;
+  animation-duration:95s;
+  animation-delay:-25s;
+}
+@keyframes themeClouds{
+  0%{ transform:translateX(0); }
+  100%{ transform:translateX(150vw); }
+}
+body.theme-clouds .card{
+  background:linear-gradient(160deg, rgba(255,255,255,.76), rgba(255,246,252,.58));
+  border-color:rgba(255,150,205,.24);
+  box-shadow:0 24px 60px rgba(150,90,190,.16);
+}
+body.theme-clouds .music-toggle{
+  background:rgba(255,255,255,.6);
+  border-color:rgba(255,150,205,.3);
+  color:#4a2148;
+}
+body.theme-clouds .music-toggle:hover{ background:rgba(255,255,255,.82); }
+body.theme-clouds .section-sub,
+body.theme-clouds .hero p,
+body.theme-clouds .scroll-cue,
+body.theme-clouds .intro .hint,
+body.theme-clouds .intro .skip{ color:rgba(74,33,72,.72); }
+body.theme-clouds .letter p{ color:rgba(74,33,72,.9); }
+body.theme-clouds .chip-btn{
+  background:rgba(255,255,255,.64);
+  border-color:rgba(255,150,205,.3);
+  color:#4a2148;
+}
+body.theme-clouds .chip-btn:hover{ background:rgba(255,255,255,.86); }
+body.theme-clouds .meter-bar{ background:rgba(255,130,190,.18); }
+body.theme-clouds .intro{
+  background:
+    radial-gradient(700px 500px at 50% 32%, rgba(255,190,225,.5), transparent 70%),
+    radial-gradient(900px 600px at 50% 105%, rgba(214,196,255,.45), transparent 70%),
+    #fbf1ff;
+}
+body.theme-clouds .intro .skip:hover{ color:#4a2148; }
+body.theme-clouds .bunny-bubble{
+  background:#fffdfb;
+  color:#4a2148;
+  box-shadow:0 10px 24px rgba(150,90,190,.24);
+}
+body.theme-clouds .grad{
+  background:linear-gradient(100deg, #e0a44f, #ff7db4 36%, #e0569c 62%, #9b6dff);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+body.theme-clouds .hero h1{ filter:drop-shadow(0 10px 30px rgba(255,120,180,.35)); }
+/* --- shared readability fix for the two light themes --- */
+body.theme-pastel .section-sub,
+body.theme-pastel .story-text,
+body.theme-pastel .count-box .lbl,
+body.theme-pastel .beats,
+body.theme-pastel .kiss-line,
+body.theme-pastel .final .lead,
+body.theme-pastel .answer p,
+body.theme-pastel .answer .ps,
+body.theme-pastel footer,
+body.theme-pastel .intro .hint,
+body.theme-clouds .section-sub,
+body.theme-clouds .story-text,
+body.theme-clouds .count-box .lbl,
+body.theme-clouds .beats,
+body.theme-clouds .kiss-line,
+body.theme-clouds .final .lead,
+body.theme-clouds .answer p,
+body.theme-clouds .answer .ps,
+body.theme-clouds footer,
+body.theme-clouds .intro .hint{
+  color:rgba(74,33,72,.72);
+}
+body.theme-pastel .count-box,
+body.theme-clouds .count-box{
+  background:rgba(255,255,255,.5);
+  border-color:rgba(255,150,205,.3);
+}
+body.theme-pastel .scratch-wrap,
+body.theme-clouds .scratch-wrap{
+  background:linear-gradient(160deg, rgba(255,150,200,.22), rgba(210,170,255,.18));
+  border-color:rgba(255,150,205,.35);
+}
+body.theme-pastel .answer,
+body.theme-clouds .answer{
+  background:linear-gradient(160deg, rgba(255,170,210,.3), rgba(210,170,255,.22));
+  border-color:rgba(255,150,205,.4);
+}
+body.theme-pastel .ask .btn.maybe,
+body.theme-clouds .ask .btn.maybe{
+  background:rgba(255,255,255,.6);
+  color:var(--cream);
+  border-color:rgba(255,150,205,.4);
+}
