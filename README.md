@@ -2,7 +2,7 @@
 
 An interactive proposal that starts with a sealed letter and ends with a postcard you can keep. Built with HTML, CSS and vanilla JavaScript. No build step or backend required.
 
-**[Open the live proposal](https://aman-ksyp.github.io/Will-you-marry-me-Proposal-/)** · [Watch the walkthrough (WebM)](https://raw.githubusercontent.com/aman-ksyp/Will-you-marry-me-Proposal-/main/docs/proposal.webm) · [Personalize it](#make-it-yours)
+**[Open the live proposal](https://aman-ksyp.github.io/Will-you-marry-me-Proposal-/)** · [Watch the walkthrough](#video-walkthrough) · [Personalize it](#make-it-yours)
 
 [![Two bunnies on a swing under the moon, with three stars hiding wishes](docs/moonlight.jpg)](https://aman-ksyp.github.io/Will-you-marry-me-Proposal-/)
 
@@ -14,6 +14,16 @@ An interactive proposal that starts with a sealed letter and ends with a postcar
 - **Keep the moment.** Choosing “Yes” starts a celebration and generates a personalized PNG postcard with the local date and time. The answer is not sent to a server.
 
 ![The reasons grid with one card turned over to reveal its message](docs/cards.jpg)
+
+## Video walkthrough
+
+**[▶ Play all three recordings with sound · 1:35](https://aman-ksyp.github.io/Will-you-marry-me-Proposal-/docs/walkthrough.mp4)**
+
+Select an animated preview to start the video at that chapter.
+
+| Part 1 · 0:00 | Part 2 · 0:26 | Part 3 · 1:01 |
+| :---: | :---: | :---: |
+| [![Play recording 1](docs/part-1.gif)](https://aman-ksyp.github.io/Will-you-marry-me-Proposal-/docs/walkthrough.mp4#t=0) | [![Play recording 2](docs/part-2.gif)](https://aman-ksyp.github.io/Will-you-marry-me-Proposal-/docs/walkthrough.mp4#t=26.01) | [![Play recording 3](docs/part-3.gif)](https://aman-ksyp.github.io/Will-you-marry-me-Proposal-/docs/walkthrough.mp4#t=61.08) |
 
 ## Make it yours
 
