@@ -1,8 +1,10 @@
 # Will You Marry Me? 💍
 
-An interactive proposal that starts with a sealed letter and ends with a postcard you can keep. Built with HTML, CSS and vanilla JavaScript. No build step or backend required.
+Designed and developed by **[Aman Kashyap](https://github.com/aman-ksyp)**
 
-**Built by [Aman Kashyap](https://github.com/aman-ksyp) · Fully responsive across desktop, tablet and mobile.**
+An interactive proposal that starts with a sealed letter and ends with a postcard you can keep. Fully responsive across phones, tablets and desktops.
+
+Built with HTML, CSS and vanilla JavaScript. No build step or backend required.
 
 **[Open the live proposal](https://aman-ksyp.github.io/Will-you-marry-me-Proposal-/)** · [Watch the walkthrough](#video-walkthrough) · [Personalize it](#make-it-yours)
 
