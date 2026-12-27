@@ -2,6 +2,8 @@
 
 An interactive proposal that starts with a sealed letter and ends with a postcard you can keep. Built with HTML, CSS and vanilla JavaScript. No build step or backend required.
 
+**Built by [Aman Kashyap](https://github.com/aman-ksyp) · Fully responsive across desktop, tablet and mobile.**
+
 **[Open the live proposal](https://aman-ksyp.github.io/Will-you-marry-me-Proposal-/)** · [Watch the walkthrough](#video-walkthrough) · [Personalize it](#make-it-yours)
 
 [![Two bunnies on a swing under the moon, with three stars hiding wishes](docs/moonlight.jpg)](https://aman-ksyp.github.io/Will-you-marry-me-Proposal-/)
